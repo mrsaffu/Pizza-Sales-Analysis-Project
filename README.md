@@ -157,6 +157,21 @@ This project demonstrates the use of SQL for data analysis in a business context
 
 ---
 
+## 🔗 Live Repository
+
+[GitHub Repo](https://github.com/mrsaffu/Pizza-Sales-Analysis-Project.git)
+
 If you found this project helpful, please give it a star and follow the repository for more data analysis projects!
 
 Happy querying!
+
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mrsaffu/Pizza-Sales-Analysis-Project.git
+
+
